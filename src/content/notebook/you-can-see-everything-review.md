@@ -49,8 +49,8 @@ draft: false
 Years ago I was amazed by Michael Moore and his documentary *Bowling for Columbine*. Then I watched *Sicko* and *The Awful Truth* and something broke for me. I realized they were just edited reality, built to send a message. After that, I never watched a documentary with the same trust again. *You Can See Everything* explores that exact feeling in many different ways, and it felt very good to go as deep into it as only a Nathan Fielder project can.
 
 <figure>
-<img src="/assets/images/you-can-see-everything-still-4.jpg" alt="Billy Evans, Elizabeth Holmes and Nathan Fielder sitting on a bed watching footage on a laptop" />
-<figcaption>Watching themselves on screen. Interpretation and reality, side by side on the same bed.</figcaption>
+<img src="/assets/images/you-can-see-everything-still-4.jpg" alt="Billy Evans, Elizabeth Holmes and Nathan Fielder sitting on a bed watching The Dropout on a laptop" />
+<figcaption>Watching <em>The Dropout</em>. Elizabeth facing someone else’s version of herself.</figcaption>
 </figure>
 
 My main takeaway is that there is no real reality. There is only the edited truth of a documentary or a TV show. When the film brings in *The Dropout*, the Hulu series about Holmes, and Billy faces the gap between interpretation and reality, the question becomes who gets to use Elizabeth's image, for business or for entertainment, and what that says about them, or about Elizabeth. That is exactly the promise of the invitation to "see everything." But truth lies in the eye of the beholder, and with Holmes, that is especially hard to read. You don't know who is lying or who is manipulating. And Nathan himself struggles, openly, with what to bring to the screen and how. Even the person holding the camera is not sure where the truth ends and the edit begins.
