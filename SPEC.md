@@ -56,8 +56,10 @@ web-astro/
 
 Tipografía (Google Fonts):
 - Headings: Fraunces (400, 500, 600, italic)
-- Body: EB Garamond (400, 500, 600, italic)
-- Monospace/UI: Special Elite
+- Body: Literata (400, 600, italic)
+- Monospace/UI: Courier Prime (400, 700)
+
+Desde 2026-12-08. Detalle y reseñas en modo Screen: ver AGENTS.md.
 
 ## Sistema de artículos
 
