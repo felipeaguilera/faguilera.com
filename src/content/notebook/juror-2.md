@@ -45,8 +45,8 @@ The movie goes beyond the profound moral dilemma, offering enough twists, revela
 
 ## Remarkable Court Dramas
 
-1. 12 Angry Men (1957). Directed by Sydney Lumet.
-2. Primal Fear (1996). Directed by Gregory Hobbit.
+1. 12 Angry Men (1957). Directed by Sidney Lumet.
+2. Primal Fear (1996). Directed by Gregory Hoblit.
 3. A Few good Men (1992). Directed by Rob Reiner
 4. Anatomy of a Fall (2023). Directed by Justine Triet.
 5. The Trial of the Chicago 7 (2020). Directed by Aaron Sorkin

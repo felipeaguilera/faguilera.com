@@ -48,11 +48,11 @@ I must admit that I have not stopped to check what the director James Mangold ha
 
 ## Interesting movies about Rock...
 
-1. Inside Llewyn Davis (2013) Dir. Joen and Ethan Coen
+1. Inside Llewyn Davis (2013) Dir. Joel and Ethan Coen
 2. Walk the Line (2005) Dir. James Mangold
 3. Rocketman (2019) Dir. Dexter Fletcher
-4. Bohemian Rhapsody (2018) Dir. Brian Singer
-5. Control (2007) Dir. Anton Corbjin
+4. Bohemian Rhapsody (2018) Dir. Bryan Singer
+5. Control (2007) Dir. Anton Corbijn
 
 ## For Discussion
 
