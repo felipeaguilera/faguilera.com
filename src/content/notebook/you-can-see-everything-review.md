@@ -10,22 +10,34 @@ draft: false
 
 # Synopsis
 
-I've been a huge Nathan Fielder fan since "Nathan for You," so I had been waiting for this one. The lights went off, and I was hooked until the end. Three hours later, as the credits rolled, Indrė looked at me: "Not sleepy at all for Nathan, huh?" She knows I usually fall asleep at the cinema. She was right. Like Elizabeth herself, I barely blinked.
+<p class="dropcap">I’ve been a huge Nathan Fielder fan since “Nathan for You,” so I had been waiting for this one. The lights went off, and I was hooked until the end. Three hours later, as the credits rolled, Indrė looked at me: “Not sleepy at all for Nathan, huh?” She knows I usually fall asleep at the cinema. She was right. Like Elizabeth herself, I barely blinked.</p>
 
 *You Can See Everything* starts with a weird but not unreasonable idea. In the weeks before Elizabeth Holmes reports to federal prison for defrauding Theranos investors, she and her partner Billy Evans invite Nathan Fielder and his crew into their life. The promise is total transparency: their family, their routines, and their version of the story, to show the world the "truth" about Elizabeth, as real as possible. Day by day, frame by frame, the conversations dig deep into her past, present and future. And that's only the first act.
+
+<figure class="wide">
+<img src="/assets/images/you-can-see-everything-still-5.jpg" alt="Elizabeth Holmes, Billy Evans and their child at the shoreline, Nathan Fielder out of focus in the foreground" />
+<figcaption>The promise was to see everything. Nathan watches from a distance anyway.</figcaption>
+</figure>
 
 # What I Liked
 
 1. **The film goes way beyond the premise.** The first part plays like the movie you expect: a strange, intimate portrait of a famous fraud before she goes to jail. You think, well, this is it. She goes to prison and that is the end. But as with every Fielder project, he goes beyond, and beyond again. Conversations about what cannot be said because of NDAs, the industry built around Holmes' image, the question of what a documentary even is. By the end, this is bigger than Theranos and Elizabeth.
 2. **Holmes as a hypnotic character.** The close-ups are intense, and they work on you. She seems completely convinced she has never lied, and for long stretches you believe her good intentions. She becomes relatable, almost a victim of the protective men around her. Billy plays the antagonist, and you start building theories: good cop, bad cop, who is using whom. It is tricky, and the film knows it, always fighting to reveal more than meets the eye.
+
+<figure class="pair">
+<img src="/assets/images/you-can-see-everything-still-1.jpg" alt="Elizabeth Holmes in close-up, smiling" />
+<img src="/assets/images/you-can-see-everything-still-6.jpg" alt="Nathan Fielder in close-up, mid-conversation" />
+<figcaption>Two faces, always in close-up. The film never lets you look away from either of them.</figcaption>
+</figure>
+
 3. **The word games.** My favorite layer. A single word can make someone guilty or truthful. When Holmes says the machine "can" run tests, the wording suggests it already works, not that it might someday. When Nathan shows Elizabeth and Billy Abbott and Costello's "Who's on First?" routine, the conversation opens endless interpretations of what is true and what is a lie, what is real and what is just a dream of changing the world, and even what a documentary is.
 4. **Nathan being Nathan.** His obsession is absurd, scary and somehow very relatable, and it slowly turns the movie into a quest for doing good, a real search for the truth. Clever, inventive and hilariously direct, he becomes, for me, the real protagonist of the film. I will remember for years the moment Billy tells him "I know how you feel," and Nathan snaps back: "No, you don't."
 
-> A single word can make someone guilty or truthful.
+<blockquote class="pull"><p>A single word can make someone guilty or truthful.</p></blockquote>
 
 <figure>
-<img src="/assets/images/you-can-see-everything-still-1.jpg" alt="Elizabeth Holmes in close-up" />
-<figcaption>Elizabeth Holmes, as close as the camera can get.</figcaption>
+<img src="/assets/images/you-can-see-everything-still-3.jpg" alt="Billy Evans and Nathan Fielder face to face in a dim room" />
+<figcaption>Billy and Nathan, face to face. “I know how you feel.” “No, you don’t.”</figcaption>
 </figure>
 
 # What Could Be Better
@@ -36,16 +48,21 @@ I've been a huge Nathan Fielder fan since "Nathan for You," so I had been waitin
 
 Years ago I was amazed by Michael Moore and his documentary *Bowling for Columbine*. Then I watched *Sicko* and *The Awful Truth* and something broke for me. I realized they were just edited reality, built to send a message. After that, I never watched a documentary with the same trust again. *You Can See Everything* explores that exact feeling in many different ways, and it felt very good to go as deep into it as only a Nathan Fielder project can.
 
-My main takeaway is that there is no real reality. There is only the edited truth of a documentary or a TV show. When the film brings in *The Dropout*, the Hulu series about Holmes, and Billy faces the gap between interpretation and reality, the question becomes who gets to use Elizabeth's image, for business or for entertainment, and what that says about them, or about Elizabeth. That is exactly the promise of the invitation to "see everything." But truth lies in the eye of the beholder, and with Holmes, that is especially hard to read. You don't know who is lying or who is manipulating. And Nathan himself struggles, openly, with what to bring to the screen and how. Even the person holding the camera is not sure where the truth ends and the edit begins.
-
-> Even the person holding the camera is not sure where the truth ends and the edit begins.
-
 <figure>
-<img src="/assets/images/you-can-see-everything-still-2.jpg" alt="Nathan Fielder behind the camera" />
-<figcaption>Nathan Fielder, never far from the edit.</figcaption>
+<img src="/assets/images/you-can-see-everything-still-4.jpg" alt="Billy Evans, Elizabeth Holmes and Nathan Fielder sitting on a bed watching footage on a laptop" />
+<figcaption>Watching themselves on screen. Interpretation and reality, side by side on the same bed.</figcaption>
 </figure>
 
+My main takeaway is that there is no real reality. There is only the edited truth of a documentary or a TV show. When the film brings in *The Dropout*, the Hulu series about Holmes, and Billy faces the gap between interpretation and reality, the question becomes who gets to use Elizabeth's image, for business or for entertainment, and what that says about them, or about Elizabeth. That is exactly the promise of the invitation to "see everything." But truth lies in the eye of the beholder, and with Holmes, that is especially hard to read. You don't know who is lying or who is manipulating. And Nathan himself struggles, openly, with what to bring to the screen and how. Even the person holding the camera is not sure where the truth ends and the edit begins.
+
+<blockquote class="pull"><p>There is always an editing room, and that applies to everyone, not only artists.</p></blockquote>
+
 That same night, back home, we rewatched *The Inventor*, Alex Gibney's HBO documentary. Indrė was surprised by her own shift: from empathy for Elizabeth, and the possible mental issues behind her tragedy, to the sad realization that the facts are overwhelming. They are impossible to square with the woman in Fielder's film who is certain she never lied. I agree. Holmes is a delusional person, blinded by a dream, even a positive one, but some things are impossible to forgive.
+
+<figure class="wide">
+<img src="/assets/images/you-can-see-everything-still-2.jpg" alt="Nathan Fielder holding a camera rig on a balcony under a grey sky" />
+<figcaption>Nathan Fielder, never far from the edit.</figcaption>
+</figure>
 
 Lance Oppenheim co-directs, but this is Nathan's film, and slowly it becomes more about his experience than about Elizabeth. That is what makes it special: he knows he may have been misled, or got too attached, and he puts his own perception on screen. The whole project is an interpretation of himself. There is always an editing room, and that applies to everyone, not only artists.
 
@@ -69,9 +86,19 @@ Lance Oppenheim co-directs, but this is Nathan's film, and slowly it becomes mor
 
 ## For Discussion
 
-<div class="discussion-q">If every documentary is edited, what earns our trust: the facts on screen, or the filmmaker's honesty about the edit? And did Holmes lie, or did she believe her own story so much that the difference stopped mattering?</div>
-
-<div class="discussion-q"><strong>Spoiler zone (for those who have seen it).</strong> In the last segment, Nathan edits a single word of Holmes' testimony. Was he protecting her, or protecting reality? Is that any different from what all the people around her did, believing her and covering for her along the way? I would love to know how you read that moment.</div>
+<div class="discussion">
+<ol>
+<li>If every documentary is edited, what earns our trust: the facts on screen, or the filmmaker’s honesty about the edit?</li>
+<li>Did Holmes lie, or did she believe her own story so much that the difference stopped mattering?</li>
+</ol>
+<details class="spoiler">
+<summary>Spoiler zone, for those who have seen it</summary>
+<div class="spoiler-body">
+<p>In the last segment, Nathan edits a single word of Holmes’ testimony. Was he protecting her, or protecting reality? Is that any different from what all the people around her did, believing her and covering for her along the way?</p>
+<p>I would love to know how you read that moment.</p>
+</div>
+</details>
+</div>
 
 ## Technical Details
 
