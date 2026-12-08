@@ -610,6 +610,13 @@ declare module 'astro:content' {
   collection: "notebook";
   data: InferEntrySchema<"notebook">
 } & { render(): Render[".md"] };
+"es/otagi-nenbutsuji.md": {
+	id: "es/otagi-nenbutsuji.md";
+  slug: "es/otagi-nenbutsuji";
+  body: string;
+  collection: "notebook";
+  data: InferEntrySchema<"notebook">
+} & { render(): Render[".md"] };
 "es/paradise-season-1-a-thrill-ride-with.md": {
 	id: "es/paradise-season-1-a-thrill-ride-with.md";
   slug: "es/paradise-season-1-a-thrill-ride-with";
@@ -984,6 +991,13 @@ declare module 'astro:content' {
 "openai-apps-from-chat-to-platform.md": {
 	id: "openai-apps-from-chat-to-platform.md";
   slug: "openai-apps-from-chat-to-platform";
+  body: string;
+  collection: "notebook";
+  data: InferEntrySchema<"notebook">
+} & { render(): Render[".md"] };
+"otagi-nenbutsuji.md": {
+	id: "otagi-nenbutsuji.md";
+  slug: "otagi-nenbutsuji";
   body: string;
   collection: "notebook";
   data: InferEntrySchema<"notebook">

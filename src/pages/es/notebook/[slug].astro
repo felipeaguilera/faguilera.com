@@ -26,6 +26,13 @@ const hasSyndication = article.data.substackUrl || article.data.mediumUrl || art
 // Check if EN version exists
 const enArticles = await getCollection('notebook', ({ data }) => !data.draft && data.lang === 'en');
 const hasEn = enArticles.some(a => a.slug === cleanSlug);
+// Review titles split into kicker + headline: "'Film' Review: Headline"
+const reviewSplit = article.data.title.split(' Review: ');
+const isReview = reviewSplit.length > 1;
+const filmName = isReview
+  ? reviewSplit[0].replace(/\s+Film$/i, '').replace(/^[\s'"‘’“”]+|[\s'"‘’“”]+$/g, '').replace(/['"’”](?=\s*\()/g, '')
+  : '';
+const headline = isReview ? reviewSplit.slice(1).join(' Review: ') : article.data.title;
 ---
 
 <Base
@@ -55,6 +62,7 @@ const hasEn = enArticles.some(a => a.slug === cleanSlug);
     </div>
   </nav>
 
+  <div class={article.data.cover ? 'screen-top' : undefined}>
   {article.data.cover && (
     <div class="article-hero-wrap">
       <img
@@ -70,12 +78,15 @@ const hasEn = enArticles.some(a => a.slug === cleanSlug);
 
   <header class="article-header">
     <div class="wrap narrow">
-      <div class="eyebrow">{article.data.category}</div>
-      <h1 class="mast" style="font-size:52px;">{article.data.title}</h1>
+      {isReview
+        ? <span class="t-kick t-film">Review · {filmName}</span>
+        : <div class="eyebrow">{article.data.category}</div>}
+      <h1 class="mast">{headline}</h1>
       <p class="mast-sub">{article.data.description}</p>
       <p class="article-date">{formattedDate}</p>
     </div>
   </header>
+  </div>
 
   <div class="article-actions-bar">
     <div class="article-actions">

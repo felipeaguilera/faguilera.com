@@ -7,8 +7,8 @@
   --cream: #f1ece1;
   --paper: #faf7ef;
   --display: 'Fraunces', Georgia, serif;
-  --body: 'EB Garamond', Georgia, serif;
-  --type: 'Special Elite', 'Courier New', monospace;
+  --body: 'Literata', Georgia, serif;
+  --type: 'Courier Prime', 'Courier New', monospace;
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -436,6 +436,12 @@ footer { background: var(--ink); color: #cabfae; padding: 56px 0 40px; border-to
 }
 .article-body .prose figure { margin: 2em 0; max-width: 100%; }
 .article-body .prose figcaption { font-size: 15px; color: var(--muted); font-family: var(--body); font-style: italic; text-align: center; margin-top: 10px; letter-spacing: normal; }
+/* Photo gallery inside articles: <figure class="gallery"> with <img> children and an optional <figcaption>.
+   Two columns, every photo cropped to 4:5 so mixed vertical and horizontal shots line up. */
+.article-body .prose .gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 2em 0; }
+.article-body .prose .gallery img { width: 100%; height: 100%; aspect-ratio: 4 / 5; object-fit: cover; margin: 0; }
+.article-body .prose .gallery figcaption { grid-column: 1 / -1; margin-top: 4px; }
+@media print { .article-body .prose .gallery { grid-template-columns: repeat(3, 1fr); } }
 /* Related-reviews thumbnails sit inside .prose, so the generic prose img rule above
    (3 classes) was winning over the plain .thumb img rule (2 classes) and stopping it
    from filling the thumbnail box, that's the empty gray strip above each card image.
@@ -947,3 +953,43 @@ footer { background: var(--ink); color: #cabfae; padding: 56px 0 40px; border-to
 @media print {
   .article-body .prose details.spoiler .spoiler-body { display: block; }
 }
+
+/* ------------------------------------------------------------------
+   Typography C1 + Screen header for articles (FA-SiteTypography, 2026-12-08)
+   ------------------------------------------------------------------ */
+h1.mast{font-size:var(--t-title)!important}
+@media (max-width:640px){
+  .wrap{padding:0 20px}
+  .article-actions{flex-wrap:nowrap;max-width:100%}
+  .article-actions .aa-label,.article-actions .aa-divider{display:none}
+  .article-body .prose{font-size:18px;line-height:1.62}
+  .article-body .prose ol,.article-body .prose ul{padding-left:20px}
+  .article-header{padding:36px 0 22px}
+  .article-header .mast-sub{font-size:19px;line-height:1.5}
+}
+
+:root{--t-title:clamp(34px,8.8vw,60px)}
+.screen-top{position:relative;background:#0f0d0b;color:#f4efe6}
+.screen-top .article-hero-wrap{background:#0f0d0b}
+.screen-top .article-hero-wrap::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(15,13,11,0) 35%,rgba(15,13,11,.85) 78%,#0f0d0b 100%)}
+.screen-top .article-header{position:relative;margin-top:-210px;z-index:2;padding:0 0 40px}
+.screen-top .eyebrow{color:#c9bfae}
+.screen-top h1.mast{color:#f4efe6;font-weight:500;line-height:1.05;letter-spacing:-.02em;text-wrap:balance;max-width:18ch;margin-left:auto;margin-right:auto}
+.screen-top .t-film{display:block;font-family:var(--type);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);margin:0 0 12px;line-height:1.4}
+.screen-top .mast-sub{color:#d9d0c1!important;text-wrap:pretty}
+.screen-top .article-date{color:#a89e8d}
+.screen-top + .article-actions-bar{padding-top:22px}
+.article-body .prose{counter-reset:sec}
+.article-body .prose h1{font-family:var(--display);font-weight:500;font-size:30px;line-height:1.15;letter-spacing:-.01em;margin:2em 0 .6em;display:flex;align-items:baseline;gap:14px}
+.article-body .prose h1::before{counter-increment:sec;content:counter(sec,decimal-leading-zero);font-family:var(--type);font-size:13px;letter-spacing:.1em;color:var(--orange);flex:none}
+.article-body .prose h1:first-child{margin-top:0}
+@media (max-width:640px){
+  .screen-top .article-hero-wrap img{aspect-ratio:4/5;object-fit:cover;-webkit-mask-image:none;mask-image:none}
+  .screen-top .article-header{margin-top:-170px;padding-bottom:30px}
+  .article-body .prose h1{font-size:26px;margin:1.8em 0 .5em}
+}
+
+/* Pairing C1 sizes */
+.article-body .prose{font-size:18px;line-height:1.7}
+@media (max-width:640px){.article-body .prose{font-size:17px;line-height:1.65}.article-header .mast-sub{font-size:18px}}
+.screen-top .t-film{font-weight:700}
