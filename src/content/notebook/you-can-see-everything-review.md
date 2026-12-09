@@ -31,13 +31,13 @@ draft: false
 </figure>
 
 3. **The word games.** My favorite layer. A single word can make someone guilty or truthful. When Holmes says the machine "can" run tests, the wording suggests it already works, not that it might someday. When Nathan shows Elizabeth and Billy Abbott and Costello's "Who's on First?" routine, the conversation opens endless interpretations of what is true and what is a lie, what is real and what is just a dream of changing the world, and even what a documentary is.
-4. **Nathan being Nathan.** His obsession is absurd, scary and somehow very relatable, and it slowly turns the movie into a quest for doing good, a real search for the truth. Clever, inventive and hilariously direct, he becomes, for me, the real protagonist of the film. I will remember for years the moment Billy tells him "I know how you feel," and Nathan snaps back: "No, you don't."
+4. **Nathan being Nathan.** His obsession is absurd, scary and somehow very relatable, and it slowly turns the movie into a quest for doing good, a real search for the truth. Clever, inventive and hilariously direct, he becomes, for me, the real protagonist of the film. I will remember for years the moment Billy tells him "I know what you're feeling," and Nathan snaps back: "No, you don't."
 
 <blockquote class="pull"><p>A single word can make someone guilty or truthful.</p></blockquote>
 
 <figure>
 <img src="/assets/images/you-can-see-everything-still-3.jpg" alt="Billy Evans and Nathan Fielder face to face in a dim room" />
-<figcaption>Billy and Nathan, face to face. “I know how you feel.” “No, you don’t.”</figcaption>
+<figcaption>Billy and Nathan, face to face. “I know what you’re feeling.” “No, you don’t.”</figcaption>
 </figure>
 
 # What Could Be Better
